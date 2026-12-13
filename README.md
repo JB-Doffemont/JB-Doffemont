@@ -1,32 +1,85 @@
-# Bonjour, c'est JB 👋
+<div align="center">
 
-🔭 Actuellement titulaire d'un titre professionnel de niveau 6, je suis un développeur enthousiaste, en constante quête d'amélioration. Je m'efforce d'élargir mes compétences pour pouvoir les mettre au service de projets dynamiques et innovants. Mon ambition est d'obtenir un titre professionnel de niveau 7.
+<img src="./banner.jpg" alt="Jean-Bernard Doffémont · Développeur Fullstack Java Spring Boot · Angular" width="100%" />
 
-🌱 Je suis un fervent adepte de l'apprentissage continu, ma curiosité insatiable alimentant ma créativité dans la conception de fonctionnalités novatrices et d'applications web impactantes.
+<br />
 
-💪 Mes compétences techniques s'étendent de la conception de maquettes d'applications à la mise en place de solutions de gestion de contenu, en passant par le développement de pages web en interaction avec une base de données, et bien plus encore.
+# JEAN-BERNARD DOFFÉMONT
 
-🚀 J'adore donner vie à des idées, qu'elles soient simples ou complexes, utiles ou simplement originales. Le développement web est un champ où mon imagination peut s'exprimer librement et me permet de réaliser des créations exceptionnelles.
+### Développeur Fullstack · Java Spring Boot · Angular
 
-👀 Découvrez mes travaux et n'hésitez pas à me contacter pour toute collaboration, question ou juste pour dire bonjour!
+**Je conçois des applications web robustes, du back-end Spring Boot au front Angular, déployées dans le cloud.**
 
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-1BB5C9?style=for-the-badge&logo=vercel&logoColor=0B1F3A)](https://ton-portfolio.dev)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0B1F3A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jean-bernard-doffémont/)
+[![Email](https://img.shields.io/badge/CONTACT-0B1F3A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jeanbernard_doffemont@yahoo.fr)
 
+<br />
 
-## 🛠️ Compétences techniques
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1100&color=1BB5C9&center=true&vCenter=true&width=850&lines=D%C3%A9veloppeur+Fullstack+%7C+Java+%2F+Spring+Boot;Angular+%7C+TypeScript+%7C+API+REST;Azure+%7C+CI%2FCD+GitHub+Actions;Backend+%C2%B7+Cloud+%C2%B7+Bonnes+pratiques" alt="Mes domaines d'expertise" />
 
-![C](https://img.shields.io/badge/-C-%23A8B9CC?style=flat&logo=c&logoColor=black)
-![Java](https://img.shields.io/badge/-Java-%23FF5722?style=flat&logo=java&logoColor=white)
-![PHP](https://img.shields.io/badge/-PHP-%23777BB4?style=flat&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-%23F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Laravel](https://img.shields.io/badge/-Laravel-%23FF2D20?style=flat&logo=laravel&logoColor=white)
-![React Native](https://img.shields.io/badge/-ReactNative-%2362DAFB?style=flat&logo=react&logoColor=black)
-![MySQL](https://img.shields.io/badge/-MySQL-%234479A1?style=flat&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-%23F05033?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-%2312100E?style=flat&logo=github&logoColor=white)
-![Expo](https://img.shields.io/badge/-Expo-%23002050?style=flat&logo=expo&logoColor=white)
+</div>
 
-## 📈 Projets récents
-- **[MechaQuest](https://github.com/JB-Doffemont/MechaQuest)** : Un jeu passionnant de combat de robots au tour par tour, développé avec Laravel, React Native, Java, MySQL et Expo.
+---
 
-## 📫 Échangeons ensemble 
-Si vous souhaitez avoir une conversation enrichissante autour du développement logiciel, ou si vous avez une opportunité d'équipe où mes compétences pourraient s'avérer utiles, je serais ravi d'échanger avec vous. Vous pouvez me retrouver sur [LinkedIn](https://www.linkedin.com/in/jean-bernard-doffémont/). J'attends avec impatience de discuter avec vous.
+## `01` · À propos
+
+Développeur **Fullstack Java / Angular** avec **plus de 3 ans d'expérience**, je conçois des applications web de la **base de données jusqu'à l'interface**.
+
+Je travaille sur des **projets clients d'envergure** déployés sur **Azure**, avec une chaîne **CI/CD GitHub Actions**, des tests et une documentation soignés.
+
+Mon axe du moment : approfondir l'**architecture back-end Spring Boot** (sécurité, performance, tests) et explorer **Liferay DXP**.
+
+Avant le code, j'ai été **chasseur alpin** pendant 5 ans : rigueur, esprit d'équipe et sang-froid font partie de ma façon de travailler.
+
+```java
+var jeanBernard = Map.of(
+    "role",       "Développeur Fullstack",
+    "experience", "3+ ans",
+    "backend",    List.of("Java 21", "Spring Boot", "Spring Security", "JPA / Hibernate", "PostgreSQL"),
+    "frontend",   List.of("Angular", "TypeScript", "RxJS"),
+    "cloud",      List.of("Azure", "Docker", "GitHub Actions"),
+    "learning",   "Architecture Spring Boot avancée · Liferay DXP",
+    "philosophy", "Un code testé est un code qui dort tranquille."
+);
+```
+
+---
+
+## `02` · Domaines d'expertise
+
+| Domaine | Compétences |
+|:--|:--|
+| **Back-end** | Java 21, Spring Boot, Spring Security, JPA / Hibernate, API REST |
+| **Front-end** | Angular, TypeScript, RxJS, HTML5, SCSS |
+| **Données** | PostgreSQL, SQL, modélisation, migrations Flyway |
+| **Cloud & DevOps** | Azure, Docker, GitHub Actions, CI/CD |
+| **Qualité** | JUnit 5, Mockito, tests d'intégration, revues de code |
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,angular,ts,postgres,azure,docker,githubactions,git,idea&theme=dark" alt="Ma stack" />
+
+</div>
+
+---
+
+## `03` · Projets à la une
+
+| Projet | En une ligne | Stack |
+|:--|:--|:--|
+| **[event-booking-api](https://github.com/ton-pseudo/event-booking-api)** | API de réservation d'événements avec paiement et rôles | Spring Boot · PostgreSQL · Docker |
+| **[budget-dashboard](https://github.com/ton-pseudo/budget-dashboard)** | Suivi de budget fullstack avec graphiques | Spring Boot · Angular · Azure |
+| **[spring-security-lab](https://github.com/ton-pseudo/spring-security-lab)** | Démonstrateur JWT, OAuth2 et gestion des rôles | Spring Security · JUnit 5 |
+
+---
+
+## `04` · Me contacter
+
+<div align="center">
+
+**Ouvert aux échanges techniques autour de Spring Boot, Angular et du cloud.**
+
+[LinkedIn](https://www.linkedin.com/in/ton-profil/) · [Portfolio](https://ton-portfolio.dev) · [E-mail](mailto:ton.email@exemple.com)
+
+</div>
